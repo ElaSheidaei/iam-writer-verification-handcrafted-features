@@ -1,0 +1,2 @@
+method,feature_dim,scaled_pair_features,best_C,val_accuracy,val_precision,val_recall,val_f1,test_accuracy,test_precision,test_recall,test_f1
+fused_cc_lbp_compact_hog,340,True,0.1,0.8416666666666667,0.8596491228070176,0.8166666666666667,0.8376068376068376,0.8333333333333334,0.9166666666666666,0.7333333333333333,0.8148148148148148

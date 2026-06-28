@@ -1,0 +1,19 @@
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Local environment
+cv_env/
+.venv/
+env/
+
+# Raw and processed IAM images are not redistributed
+data/raw/
+data/processed/
+
+# Large or temporary files
+*.zip
+*.tar
+*.tar.gz
+.DS_Store
